@@ -4,10 +4,9 @@ A film photography light meter that checks the weather, points a needle at the r
 
 My goal was to make a tool that gives the settings for film photography instantly and seamlessly. Most non-professional photographers won't remember the Sunny 16 rule, so instead of guessing, the meter tells you right away and catches the best light of the day. I designed it like an old handheld light meter because I love the retro dial and needle, and wanted motion and interaction instead of just a digital screen.
 
-blog post 
+Blog post: [Tangible Notification System: Golden Light Meter](https://glossy-frame-d4e.notion.site/mod-4-4306d5e59d39805c8d37db4d8bbc62b1?source=copy_link)
 
-demo gif 
-
+![Golden Light Meter demo](media/demo.gif)
 
 ## How it works
 
