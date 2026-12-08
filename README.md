@@ -1,4 +1,4 @@
-# Golden Light Meter 🌅
+# 🌅 Golden Light Meter 🌅
 
 A film photography light meter that checks the weather, points a needle at the right exposure, and wiggles when golden hour starts.
 
