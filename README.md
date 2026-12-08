@@ -36,7 +36,7 @@ Put the servo and the ESP32 in their pockets inside the body, glue the dial into
 
 ## Running It
 
-1. Download the project folder and open `code/golden_hour_meter/golden_hour_meter.ino` in the Arduino IDE.
+1. Download the project folder and open `code/light_meter.ino` in the Arduino IDE.
 2. Set up TFT_eSPI for the T-Display: in `User_Setup_Select.h`, use `Setup25_TTGO_T_Display.h` instead of the default `User_Setup.h`.
 3. Add your WiFi name and password at the top of the sketch.
 4. Select LilyGo T-Display as the board, set the upload speed to 115200, and upload.
