@@ -263,7 +263,7 @@ void setup() {
   needle.write(needlePos);
 
   WiFi.mode(WIFI_STA);
-  joinWifi(WIFI_NAME, HOME_PASS);
+  joinWifi(WIFI_NAME, WIFI_PASS);
 
   configTzTime("EST5EDT,M3.2.0,M11.1.0", "pool.ntp.org");
   gotWeather = getWeather();
